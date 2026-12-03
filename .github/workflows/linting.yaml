@@ -16,11 +16,11 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       # yamllint disable-line rule:line-length
-      - uses: paddyroddy/.github/actions/linting@d2d23a28e22202cc899a4fbd87f160f4e9a5dde7 # v0
+      - uses: paddyroddy/.github/actions/linting@9f337503bf8e54e381292979dc788f4ba846fd5a # v0
         with:
           pre-commit-config: ./.pre-commit-config.yaml
 
       # yamllint disable-line rule:line-length
-      - uses: paddyroddy/.github/actions/vale@d2d23a28e22202cc899a4fbd87f160f4e9a5dde7 # v0
+      - uses: paddyroddy/.github/actions/vale@9f337503bf8e54e381292979dc788f4ba846fd5a # v0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
